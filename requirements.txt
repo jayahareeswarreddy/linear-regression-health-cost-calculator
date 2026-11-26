@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+tensorflow
+jupyter
+git+https://github.com/tensorflow/docs
+
